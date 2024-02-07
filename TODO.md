@@ -1,4 +1,9 @@
+##### 紧急
 + file_handle -> file
++ download from search parasm
++ fullscreen
+
+##### 一般
 + fetch cache
 + Search Engine Optimization
 
