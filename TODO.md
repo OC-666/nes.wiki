@@ -1,12 +1,9 @@
 ##### 紧急
-+ file_handle -> file
-+ download from search parasm
-+ fullscreen
++ 回溯
 
 ##### 一般
++ 游戏页面“打开菜单”按钮
++ 游戏页面菜单里“保存游戏”选项（如果是通过网络下载的）（选项名称待定）
++ 设置：1. 游戏页面显示菜单按钮；2. 默认全屏；
 + fetch cache
 + Search Engine Optimization
-
----
-
-+ 现有的用于“同步 gitee pages”的 action 都不太好用，先手动部署
