@@ -15,3 +15,8 @@
 
 + 开启回溯：“回溯：游戏内，按住 <kbd>Backspace</kbd> （别松开）回退进度（但为了保留游戏原始乐趣，建议少用或不用回溯）” 
 + 显示菜单：“隐藏后，仍可通过敲 <kbd>Space</kbd> 呼出菜单”
+
+##### state and rom
++ 初期的 state 先作为文件下载到本地
++ 调查 state 大致尺寸（能否转为 base64 放在 url 里）
++ pak of state and rom
