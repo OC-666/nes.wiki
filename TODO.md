@@ -7,6 +7,7 @@
 + 游戏页面菜单里“保存游戏”选项（如果是通过网络下载的）（选项名称待定）
 + fetch cache
 + Search Engine Optimization
++ 重新开始
 
 ##### 设置
 + 开关按钮太大
