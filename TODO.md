@@ -8,6 +8,7 @@
 + fetch cache
 + Search Engine Optimization
 + 重新开始
++ 游戏内菜单功能相当不严谨
 
 ##### 设置
 + 开关按钮太大
